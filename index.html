@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mohammed - Personal Page</title>
+
+    <style>
+    body {
+        background-color: #0d1117;
+        color: #e6edf3;
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+    }
+
+    header {
+        background-color: #161b22;
+        text-align: center;
+        padding: 40px;
+        border-bottom: 2px solid #00ff99;
+    }
+
+    nav {
+        margin-top: 15px;
+    }
+
+    nav a {
+        color: #00ff99;
+        text-decoration: none;
+        margin: 0 15px;
+        font-weight: bold;
+    }
+
+    nav a:hover {
+        color: #00cc88;
+    }
+
+    h1 {
+        color: #00ff99;
+    }
+
+    h2 {
+        color: #00cc88;
+    }
+
+    h3 {
+        color: #58a6ff;
+    }
+
+    section {
+        padding: 20px;
+        margin: 20px auto;
+        background-color: #161b22;
+        border-radius: 10px;
+        width: 80%;
+        box-shadow: 0px 0px 10px rgba(0, 255, 153, 0.2);
+    }
+
+    p {
+        line-height: 1.6;
+    }
+
+    ul {
+        list-style: square;
+    }
+
+    button {
+        background-color: #00ff99;
+        border: none;
+        padding: 10px 20px;
+        margin-top: 15px;
+        cursor: pointer;
+        border-radius: 5px;
+    }
+
+    button:hover {
+        background-color: #00cc88;
+    }
+
+    .project-box {
+        background-color: #0f1620;
+        padding: 15px;
+        margin-top: 15px;
+        border-radius: 8px;
+        border-left: 4px solid #00ff99;
+    }
+
+    footer {
+        background-color: #161b22;
+        text-align: center;
+        padding: 20px;
+        margin-top: 30px;
+        border-top: 2px solid #00ff99;
+        font-size: 14px;
+    }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Mohammed Ali Hayder</h1>
+    <p>Cybersecurity Engineering Student</p>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I am a second-year Cybersecurity Engineering student.
+        I am passionate about web security and ethical hacking.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>My Skills</h2>
+    <ul>
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>Basic JavaScript</li>
+        <li>Network Security Basics</li>
+    </ul>
+    <button onclick="showMessage()">Click Me</button>
+</section>
+
+<section id="projects">
+    <h2>My Projects</h2>
+
+    <div class="project-box">
+        <h3>Personal Webpage</h3>
+        <p>This is my first website built using HTML, CSS and JavaScript.</p>
+    </div>
+
+    <div class="project-box">
+        <h3>Simple Security Tool</h3>
+        <p>A basic project related to cybersecurity (work in progress).</p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: mohammed@example.com</p>
+    <p>GitHub: github.com/yourusername</p>
+</section>
+
+<footer>
+    <p>© 2026 Mohammed. All rights reserved.</p>
+</footer>
+
+<script>
+function showMessage() {
+    alert("Welcome to my personal webpage!");
+}
+</script>
+
+</body>
+</html>
